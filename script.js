@@ -107,10 +107,5 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Initialize ads
-    try {
-        (adsbygoogle = window.adsbygoogle || []).push({});
-    } catch (e) {
-        console.log('AdSense não carregou ainda');
-    }
+    
 });
